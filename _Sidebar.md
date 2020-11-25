@@ -1,3 +1,3 @@
-Blocks: <http://www.computercraft.info/wiki/Category:Blocks>
+### [Blocks](http://www.computercraft.info/wiki/Category:Blocks)
 
-Items: <http://www.computercraft.info/wiki/Category:Items>
+### [Items](http://www.computercraft.info/wiki/Category:Items)
