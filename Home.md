@@ -1,4 +1,4 @@
-Welcome to the CC: Tweaked wiki. This contains documentation for features which are not included in ComputerCraft. For more information, please refer to the these other sources:
+Welcome to the CC: Tweaked wiki. This contains documentation for features which are not auto-generated for [tweaked.cc](https://tweaked.cc/). This wiki is a work-in-progress as [ComputerCraft's wiki](http://www.computercraft.info/wiki/Main_Page) and other information is being migrated here. For any missing information, please refer to the these other sources:
  - [ComputerCraft's wiki](http://www.computercraft.info/wiki/Main_Page) - Information about the original mod. Does not include any CC: Tweaked-specific functionality.
  - [wiki.computercraft.cc](https://wiki.computercraft.cc/Main_Page) - Documentation for CC: Tweaked, in the style of the original wiki.
  - [tweaked.cc](https://tweaked.cc/) - Automatically generated documentation from CC:T's source code. This is less detailed than the above, but will always be up-to-date.
