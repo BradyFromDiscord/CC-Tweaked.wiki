@@ -45,10 +45,10 @@ Click on the name of an event type to get a more detailed description, as well a
 [`http.request()`]: https://tweaked.cc/module/http.html#v:request
 [`http.getURLAsync()`]: https://tweaked.cc/module/http.html#v:checkURLAsync
 [`http.websocketAsync()`]: https://tweaked.cc/module/http.html#v:websocketAsync
-[`char`]: ../char
-[`key`]: ../key
-[`key_up`]: ../key_up
-[`mouse_click`]: ../mouse_click
+[`char`]: char
+[`key`]: key
+[`key_up`]: key_up
+[`mouse_click`]: mouse_click
 [`mouse_drag`]: #
 [`mouse_scroll`]: #
 [`mouse_up`]: #

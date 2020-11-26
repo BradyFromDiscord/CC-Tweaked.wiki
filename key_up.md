@@ -1,8 +1,8 @@
 This event is fired when any key except Escape is released while the terminal is focused.
 
 ## Return values
-1. string: The event name.
-2. number: The numerical key value of the key pressed.
+1. [`string`]: The event name.
+2. [`number`]: The numerical key value of the key pressed.
 
 ## Other notes
 - Different versions of ComputerCraft give different results for return value 2; if you want the same program to work on any version, use [`keys.getName()`].
@@ -16,4 +16,6 @@ while true do
 end
 ```
 
+[`string`]: string
+[`number`]: number
 [`keys.getName()`]: https://tweaked.cc/module/keys.html

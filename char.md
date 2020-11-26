@@ -16,4 +16,4 @@ while true do
 end
 ```
 
-[`key`]: ../key
+[`key`]: key
