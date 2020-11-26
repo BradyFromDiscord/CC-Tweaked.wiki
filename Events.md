@@ -50,7 +50,7 @@ Click on the name of an event type to get a more detailed description, as well a
 [`key_up`]: key_up
 [`mouse_click`]: mouse_click
 [`mouse_drag`]: mouse_drag
-[`mouse_scroll`]: #
+[`mouse_scroll`]: mouse_scroll
 [`mouse_up`]: #
 [`paste`]: #
 [`redstone`]: #
