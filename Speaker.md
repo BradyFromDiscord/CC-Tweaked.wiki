@@ -1,4 +1,4 @@
-Speakers are a block which allow computers to play muisic in world. They can be wrapped as peripherals (with name `speaker`) and used as upgrades for pocket computers and turtles.
+Speakers are a block which allow computers to play music in world. They can be wrapped as peripherals (with name `speaker`) and used as upgrades for pocket computers and turtles.
 
 The speaker has a limit to the number of notes and sounds which can be played in a single tick. At most one sound (played using `playSound`) can be played each tick. However, one can play up to 8 notes (using `playNote`) each tick, allowing you to create complex note-block melodies using the speaker.
 
