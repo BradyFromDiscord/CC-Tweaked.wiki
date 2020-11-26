@@ -7,6 +7,7 @@ This event is fired every time the mouse is moved until the user releases the mo
 4. [`number`]: The Y-coordinate of the drag (in screen-characters).
 
 ## Other notes
+- This event is only available on Advanced systems, as only Advanced systems have mouse support.
 - The event will only be fired when the mouse moves to another character position, dragging within the same character will have no effect.
 
 ## Example
