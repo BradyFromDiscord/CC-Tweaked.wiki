@@ -4,7 +4,7 @@ A list of all event types can be found below.
 To listen for any events (or a specific event), use [`os.pullEvent()`].
 
 Every event type returns values based on the result of the event 
-(i.e. the event type `char` will return the value of the letter that was typed).
+(i.e. the event type [`char`] will return the value of the letter that was typed).
 Click on the name of an event type to get a more detailed description, as well as the return values of that event type. (Note: some event types don't have pages yet, so their links won't work.)
 ## Event types
 | Name                  | Description                                                                     |
@@ -46,8 +46,8 @@ Click on the name of an event type to get a more detailed description, as well a
 [`http.getURLAsync()`]: https://tweaked.cc/module/http.html#v:checkURLAsync
 [`http.websocketAsync()`]: https://tweaked.cc/module/http.html#v:websocketAsync
 [`char`]: ../char
-[`key`]: #
-[`key_up`]: #
+[`key`]: ../key
+[`key_up`]: ../key_up
 [`mouse_click`]: #
 [`mouse_drag`]: #
 [`mouse_scroll`]: #
