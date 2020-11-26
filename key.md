@@ -20,7 +20,7 @@ while true do
   print( isHeld and " is being held." or " was pressed." )
 end
 ```
-<!-- reference links to other parts of the documentation/ -->
+
 [`string`]: string
 [`number`]: number
 [`boolean`]: boolean
