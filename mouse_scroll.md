@@ -1,4 +1,4 @@
-Fired when a mousewheel is scrolled in the terminal.
+This event is fired when a mousewheel is scrolled in the terminal.
 
 ## Return values
 1. [`string`]: The event name.
